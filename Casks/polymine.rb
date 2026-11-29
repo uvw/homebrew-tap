@@ -1,17 +1,17 @@
 cask "polymine" do
-  version "0.2.0"
+  version "0.3.0"
 
   on_arm do
     url "https://github.com/uvw/polymine/releases/download/v#{version}/Polymine_#{version}_aarch64.dmg"
-    sha256 "9eeec162b66a9df91366c6bab5b29bca2fe94e86f0624c9ff205e2fcbcf78fde"
+    sha256 "b81b4abbc5a0d361efd81c9556fdaf1f0560411d52e553010ea282a82dbf41d8"
   end
   on_intel do
     url "https://github.com/uvw/polymine/releases/download/v#{version}/Polymine_#{version}_x64.dmg"
-    sha256 "df09a92110caa92fa6235d31778d6fbc6cd5f97249ca01194cdc0d37ed169714"
+    sha256 "a6a9fcc76f7b600dcaf83e64959375749782da25b62dc52767704258db05d305"
   end
 
   name "Polymine"
-  desc "Minesweeper on many tilings, with an assistant that plays for real"
+  desc "Minesweeper on hexagons, kites, and other tilings, with an assistant"
   homepage "https://github.com/uvw/polymine"
 
   # The app installs its own updates, so brew upgrade skips it unless --greedy.
