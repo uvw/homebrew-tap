@@ -1,28 +1,28 @@
 class Claudes < Formula
   desc "Manage Claude Code sessions: list, pin, restart, pause, and resume"
   homepage "https://github.com/uvw/claudes"
-  version "0.10.1"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/uvw/claudes/releases/download/v0.10.1/claudes_0.10.1_darwin_arm64.tar.gz"
-      sha256 "31d208e77ef00990f356a1979bde93e802985ef575c36c32cce1477d7175df93"
+      url "https://github.com/uvw/claudes/releases/download/v0.11.0/claudes_0.11.0_darwin_arm64.tar.gz"
+      sha256 "511e027527f36f0f45a632b3260a67bd7e4e33ba3f1463523f43fbdbaabb5857"
     end
     on_intel do
-      url "https://github.com/uvw/claudes/releases/download/v0.10.1/claudes_0.10.1_darwin_amd64.tar.gz"
-      sha256 "f8a7f6a206feacc4b48995aea5491a1df41572529260aa691fe64929b1218b82"
+      url "https://github.com/uvw/claudes/releases/download/v0.11.0/claudes_0.11.0_darwin_amd64.tar.gz"
+      sha256 "6997b08ad8a88a8d0ad16734d8a125eb0206c6260a80b34b7c0df6a4fecacd34"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/uvw/claudes/releases/download/v0.10.1/claudes_0.10.1_linux_arm64.tar.gz"
-      sha256 "1b0affc4a5602b5691aac3aad36168c5bfc7f079c625a64ad886c021f66f6c34"
+      url "https://github.com/uvw/claudes/releases/download/v0.11.0/claudes_0.11.0_linux_arm64.tar.gz"
+      sha256 "b90ef662d1d56c97066e6f2cedea864bdecd2aee7765ad1632be4a0a18216753"
     end
     on_intel do
-      url "https://github.com/uvw/claudes/releases/download/v0.10.1/claudes_0.10.1_linux_amd64.tar.gz"
-      sha256 "34984e9627063229d122f64116c7894cc2a7dc260e853b632b74b0475334e86e"
+      url "https://github.com/uvw/claudes/releases/download/v0.11.0/claudes_0.11.0_linux_amd64.tar.gz"
+      sha256 "1ffd4d2978ec268077352cf6850b5378194a1e72aa19749f8424e9b5289ad6b5"
     end
   end
 
