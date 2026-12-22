@@ -1,13 +1,13 @@
 cask "polymine" do
-  version "0.5.0"
+  version "0.5.1"
 
   on_arm do
     url "https://github.com/uvw/polymine/releases/download/v#{version}/Polymine_#{version}_aarch64.dmg"
-    sha256 "22b00c6047d69b4b0d7dcd40498e00c5ecf002f6109b49d46f2914affb595129"
+    sha256 "208f888fa384ba61db31c17e43846c60c4dde49fab7eb2bccc71547d241eb937"
   end
   on_intel do
     url "https://github.com/uvw/polymine/releases/download/v#{version}/Polymine_#{version}_x64.dmg"
-    sha256 "23cb518592f01bb94ab528d163ee73b98cc8d91dde45a93dcf0a02608683184e"
+    sha256 "350a13b85cafe320131bf42ef06289cd1ec481fcd3bb84d7cac9929d8dbb6f35"
   end
 
   name "Polymine"
